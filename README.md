@@ -1,2 +1,2 @@
 # build-status-viewer
-Public build status aggregator
+Service component.
